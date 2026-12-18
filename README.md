@@ -20,7 +20,6 @@ This system watches a room for smoke and gas leaks. When it detects any of them,
 | Part | Purpose |
 |---|---|
 | Arduino Uno | Main controller |
-| Arduino Nano | Reads the ZP101 and signals the Uno |
 | MQ-2 | Smoke sensor |
 | MQ-5 | Gas (LPG) sensor |
 | SIM800L | SMS and voice calls |
@@ -42,7 +41,6 @@ This system watches a room for smoke and gas leaks. When it detects any of them,
 | D2 / D3 | SIM800L TX / RX |
 | D4 to D7 | Keypad rows |
 | D8 to D11 | Keypad columns |
-| D12 | Burnt-smell signal from the Nano |
 | D13 | Buzzer |
 
 ## Using the system
