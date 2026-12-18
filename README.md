@@ -23,7 +23,6 @@ This system watches a room for smoke and gas leaks. When it detects any of them,
 | Arduino Nano | Reads the ZP101 and signals the Uno |
 | MQ-2 | Smoke sensor |
 | MQ-5 | Gas (LPG) sensor |
-| ZP101 | Burnt-smell sensor |
 | SIM800L | SMS and voice calls |
 | DFPlayer Mini + SD card | Stores and plays warning recordings |
 | TDA2822M amplifier + speakers | Audio output |
